@@ -1,0 +1,6 @@
+@HumanaClaimsAPI_HostAddress = http://localhost:5130
+
+GET {{HumanaClaimsAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
